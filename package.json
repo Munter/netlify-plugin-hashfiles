@@ -56,7 +56,7 @@
     "offline-github-changelog": "4.0.0",
     "prettier": "3.10.3",
     "rimraf": "6.1.5",
-    "strip-ansi": "7.2.0",
+    "strip-ansi": "8.0.0",
     "typescript": "7.1.2",
     "unexpected": "13.2.1",
     "unexpected-assetgraph": "1.1.2",
